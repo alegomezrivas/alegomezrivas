@@ -1,76 +1,33 @@
-<!--
-**alegomezrivas/alegomezrivas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Alejandro Gómez Rivas
 
-Here are some ideas to get you started:
+**Senior mobile developer, Flutter and Android** · **English** · [Español](README.es.md)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+10 years building apps, more than 7 with Flutter: payments and remittances, real-time logistics, and field apps that work offline. Remote since 2020 for companies in the US, Chile and Brazil. Open to relocating to Spain or Portugal.
 
-### Hi, I'm Alejandro 👋
+**[Portfolio: alegomezrivas.github.io](https://alegomezrivas.github.io)** · [LinkedIn](https://www.linkedin.com/in/arivas92) · [alegomezrivas92@gmail.com](mailto:alegomezrivas92@gmail.com)
 
-![Views](https://komarev.com/ghpvc/?username=alegomezrivas&label=VIEWS&color=0e75b6&style=for-the-badge)
+## Professional work
 
-## 💫 About Me
+The code belongs to each company, so here is what I did on each project.
 
-- 📱 Mobile developer specialized in **Flutter / Dart**
-- 🏗️ I work with **Clean Architecture**, **Stacked**, **GoRouter** and **Reactive_forms**
-- 🌱 Always learning something new in the Flutter ecosystem
+| Project | What I did | Stack |
+|---|---|---|
+| **[Cubamax](https://play.google.com/store/apps/details?id=com.exactity.android.cubamax)** (2025 – present)<br>100,000+ downloads on Google Play | Rebuilt the legacy code with one other developer. Card payments, remittances, top-ups, shipment tracking, flights. Store releases. | Flutter, Stacked, GoRouter, Codemagic |
+| **Secretsy and Fantayx** (2023 – 2026)<br>Secretsy: 20,000 users in its first month | Built both social apps, owning features end to end, and led QA. | Flutter, Stacked, Reactive Forms |
+| **AgTrace** (2022 – 2023)<br>Sole mobile developer | Offline recording with sync for field work, and plot mapping. | Flutter, offline sync, OpenStreetMap |
+| **GoHeavy** (2019 – 2020)<br>Team of 4 Flutter developers | Real-time matching of requests to nearby drivers, and payments. | Flutter, GraphQL, WebSockets, Stripe, Google Maps |
 
-## 📫 How to reach me
+## Code you can read
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arivas92)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alegomezrivas92@gmail.com)
+- **[Stark Showcase](https://github.com/alegomezrivas/demo)**: complete Flutter app with a Node.js backend. Clean Architecture, Stacked, GoRouter, token renewal, biometrics, 1,100+ Flutter tests and CI. Built with Claude Code as a coding agent, against the architecture, testing and security rules in the repository.
+- **[kotlin_clean](https://github.com/alegomezrivas/kotlin_clean)**: native Android news reader with local cache. Kotlin, Room, Retrofit, RxJava, Dagger (2021).
+- **[notes](https://github.com/alegomezrivas/notes)**: local notes app. Clean Architecture, Provider, Hive.
 
-## 💻 Tech Stack
+## Open source
 
-<!-- Mobile -->
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+- **[map_launcher](https://github.com/mattermoran/map_launcher/pull/25)**: co-authored support for Maps.Me and OsmAnd.
+- **[flutter_image_compress](https://github.com/fluttercandies/flutter_image_compress/pull/100)**: small refactor.
 
-<!-- Backend & data -->
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![REST](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=swagger&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+## Tools
 
-<!-- Web -->
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
-![Divi](https://img.shields.io/badge/Divi-8C49E9?style=for-the-badge&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
-
-<!-- Tools -->
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-## 🤝 Open Source Contributions
-
-- 🖼️ [**flutter_image_compress**](https://github.com/fluttercandies/flutter_image_compress) – Optimized image compression plugin for Flutter.
-- 🗺️ [**map_launcher**](https://github.com/mattermoran/map_launcher) – Plugin to open map apps and manage markers from Flutter apps.
-
-## 📊 GitHub Stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=alegomezrivas&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alegomezrivas&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+**Mobile:** Flutter, Dart, Kotlin, Java · **State:** Stacked, Bloc, Provider, GetX · **Data:** SQLite, Hive, Room, Firebase · **APIs:** REST, GraphQL, WebSockets · **Delivery:** GitHub Actions, Codemagic, Google Play, App Store
